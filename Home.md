@@ -9,7 +9,7 @@ Bienvenido a la wiki del proyecto **BI-Etapa1**. Aquí encontrarás la documenta
 - [Sección 2, 3 y 4 – Entendimiento, preparación de datos, modelado y resultados](https://github.com/SamuelRT123/BI-Etapa1/wiki/Secci%C3%B3n-2.-Entendimiento-y-preparaci%C3%B3n-de-los-datos.)  
 - [Sección 5 – Trabajo en equipo](https://github.com/SamuelRT123/BI-Etapa1/wiki/Secci%C3%B3n-5.-Trabajo-en-equipo)  
 
-## 👥 Equipo
+## Equipo
 - **Nicolás Gonzalez- 202310041** – Líder de proyecto y de negocio  
 - **David Quiroga- 202310820** – Líder de datos  
 - **Samuel Rodríguez- 202310140** – Líder de analítica  
