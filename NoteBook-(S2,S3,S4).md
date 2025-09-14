@@ -5,4 +5,4 @@ Dentro del archivo .ipynb se encuentran las secciones 2,3,4. Se recomienda ejecu
 [archivo_clasificado_FINAL.xlsx](https://github.com/user-attachments/files/22316647/archivo_clasificado_FINAL.xlsx)
 
 Video de explicación:
-https://youtu.be/HXwhBoRPtm8
+https://youtu.be/NUzyzEmtB20
