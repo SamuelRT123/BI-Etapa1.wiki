@@ -1,1 +1,1 @@
-.Aqui va el NoteBook
+Se recomienda clonar el proyecto en vscode para no tener problemas de referencia a los archivos de datos.
