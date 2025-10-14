@@ -11,6 +11,10 @@ Bienvenido a la wiki del proyecto **BI-Etapa1**. Aquí encontrarás la documenta
 (El video de explicación se encuentra subido al repositorio y al final de la sección 4 se encuentra subido también)
 - [Sección 5 – Trabajo en equipo](https://github.com/SamuelRT123/BI-Etapa1/wiki/Secci%C3%B3n-5.-Trabajo-en-equipo)  
 
+- [Trabajo en equipo](https://github.com/SamuelRT123/BI-Etapa1/wiki/Trabajo-en-equipo-etapa-2) Etapa 2
+
+El video explicativo de la pagina web se encuentra al final de este README
+
 ## Equipo
 - **Nicolás Gonzalez- 202310041** – Líder de proyecto y de negocio  
 - **David Quiroga- 202310820** – Líder de datos  
