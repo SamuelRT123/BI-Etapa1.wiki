@@ -1,0 +1,1 @@
+Se recomienda clonar el repositorio e ir a la carpeta "Etapa 2"
