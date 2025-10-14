@@ -1,4 +1,4 @@
-# Proyecto 1 – Analítica de Textos (Etapa 2)
+# Proyecto 1 – Analítica de Textos
 
 Este proyecto se desarrolla en el curso **ISIS-3301 – Inteligencia de Negocios** y tiene como propósito aplicar metodologías de **analítica de textos** para apoyar al **Fondo de Población de las Naciones Unidas (UNFPA)** en la clasificación de opiniones ciudadanas según los **Objetivos de Desarrollo Sostenible (ODS)**. Con esto se busca **apoyar la toma de decisiones** en políticas públicas, alineadas con la Agenda 2030 de la ONU.
 
