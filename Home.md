@@ -1,4 +1,4 @@
-# Proyecto 1 – Analítica de Textos (Etapa 1)
+# Proyecto 1 – Analítica de Textos (Etapa 2)
 
 Este proyecto se desarrolla en el curso **ISIS-3301 – Inteligencia de Negocios** y tiene como propósito aplicar metodologías de **analítica de textos** para apoyar al **Fondo de Población de las Naciones Unidas (UNFPA)** en la clasificación de opiniones ciudadanas según los **Objetivos de Desarrollo Sostenible (ODS)**. Con esto se busca **apoyar la toma de decisiones** en políticas públicas, alineadas con la Agenda 2030 de la ONU.
 
@@ -15,3 +15,6 @@ Bienvenido a la wiki del proyecto **BI-Etapa1**. Aquí encontrarás la documenta
 - **Nicolás Gonzalez- 202310041** – Líder de proyecto y de negocio  
 - **David Quiroga- 202310820** – Líder de datos  
 - **Samuel Rodríguez- 202310140** – Líder de analítica  
+
+Video ETAPA 2
+https://youtu.be/PEo4i2tdyI0
